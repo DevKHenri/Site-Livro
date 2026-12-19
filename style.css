@@ -1,0 +1,208 @@
+@font-face {
+  font-family: "Foglihten No07";
+  src: url("FoglihtenNo07.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html {
+    scrollbar-color: #a39d8b #1e1e1e;
+}
+
+body {
+    display: flex;
+    background-color: #E6DDC5;
+    min-height: 100vh;
+    overflow-anchor: none;
+    scroll-behavior: auto;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    background-color: #000000;
+    align-items: center;
+    gap: 30px;
+}
+
+header img {
+    height: 65px;
+    width: auto;
+    margin: 10px;
+}
+
+header a {
+    font-family: "Foglihten No07", serif;
+    color: #E6DDC5;
+    font-size: 150%;
+    text-decoration: none;
+}
+
+main {
+    margin: 15px;
+    flex: 1;
+}
+
+.intro {
+    display: grid;
+    gap: 10px;
+}
+
+.titulo {
+    font-family: "Foglihten No07", serif;
+}
+
+p {
+    font-family: "Merriweather", serif;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 125%;
+    text-align: justify;
+}
+
+.oculto {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+}
+
+.card {
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 275px;
+    padding: 40px 20px;
+    text-align: center;
+    margin: 5px;
+    position: relative;
+}
+
+.card img {
+    object-fit: cover;
+    display: block;
+    max-width: 100%;
+}
+
+.card.fav {
+    background-color: rgba(167, 136, 0, 0.5);
+    border-radius: 15px;
+}
+
+.capa {
+    position: relative;
+    display: inline-block;
+}
+
+.capa img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.capa .fav-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 25px;  
+    top: auto;
+    left: auto;
+}
+
+.fav-btn img {
+    height: 25px;
+}
+
+
+.biblioteca {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.autores {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.detalhes {
+    font-size: 90%;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.sub {
+    font-size: 100%;
+    text-align: center;
+}
+
+details {
+    scroll-margin-top: 20px;
+}
+
+footer {
+    background-color: #000000;
+    color: #E6DDC5;
+    padding: 17px 5px;
+}
+
+.footer {
+    font-family: "Foglihten No07", serif;
+}
+
+#gap {
+    margin-bottom: 20px;
+}
+
+.fav-btn {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.fav-btn:focus-visible {
+    outline: 2px solid #a78800;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* Mensagem quando não existem favoritos */
+.sem-favoritos {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 100%;
+}
+
+/* Mensagem quando não existem leituras iniciadas */
+.sem-leitura {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 100%;
+}
+
+.remover-btn {
+    font-family: "Foglihten No07", serif;
+    background-color: #000000;
+    color: #E6DDC5;
+    border: 0;
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.remover-btn:hover {
+    background-color: #333333;
+}
